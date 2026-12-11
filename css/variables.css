@@ -1,0 +1,42 @@
+/* ===================================
+   VARIABLES GLOBALES
+   :root es la raíz del documento; todo lo que se
+   declara aquí está disponible en toda la página.
+=================================== */
+:root {
+  /* ---------- Colores ---------- */
+  --color-bg: #faf8f5;        /* fondo claro, cálido */
+  --color-bg-alt: #f1ede6;    /* fondo para bloques (como Esther) */
+  --color-text: #282828;      /* el mismo gris oscuro de su sitio */
+  --color-muted: #8a8580;     /* textos secundarios */
+  --color-line: #e3ded6;      /* líneas finas */
+  --color-red: #e10600;       /* títulos en rojo (su sitio usa #FF0000; este es un poquito más suave) */
+  --color-white: #ffffff;
+
+  /* ---------- Tipografías ----------
+     Su portafolio de Adobe usa:
+       · Acumin Pro  → textos y títulos de proyectos
+       · Plunct      → el título grande escrito a mano
+     Son fuentes de Adobe Fonts. Si se activa el kit de
+     Adobe (ver README) se usan las reales; mientras
+     tanto, se usan alternativas gratis de Google Fonts. */
+  --font-text: "acumin-pro", "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-hand: "plunct", "Shadows Into Light Two", cursive;
+
+  /* ---------- Espaciados (mucho aire) ---------- */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 6rem;
+  --space-2xl: 8rem;
+  --space-3xl: 10rem;
+
+  --gap-grid: clamp(2rem, 5vw, 4.5rem); /* espacio entre fotos */
+
+  /* ---------- Tamaños ---------- */
+  --container-width: 1240px;
+  --header-height: 92px;
+
+  --transition: 0.35s ease;
+}

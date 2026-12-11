@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sobre mí | Lale Hernández</title>
+    <meta name="description" content="Lale Hernández — dirección audiovisual, fotografía documental y edición." />
+
+    <!-- Tipografías
+         1) Adobe Fonts (las mismas de su portafolio: Acumin Pro + Plunct).
+            Quita el comentario y pon el ID de su kit (ver README).
+         2) Google Fonts: alternativas gratis mientras tanto. -->
+    <!-- <link rel="stylesheet" href="https://use.typekit.net/TU_KIT.css" /> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;700&family=Shadows+Into+Light+Two&display=swap" rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body data-page="about">
+    <header id="site-header"></header>
+
+    <main>
+      <div class="container about-grid">
+        <div class="about-photo reveal">
+          <img id="about-photo" alt="Lale Hernández" />
+        </div>
+
+        <div class="about-text">
+          <p class="eyebrow" data-i18n="about.title"></p>
+          <h1 class="hand-title">Lale Hernández</h1>
+          <p data-i18n="about.p1"></p>
+          <p data-i18n="about.p2"></p>
+          <p data-i18n="about.p3"></p>
+
+          <div class="about-links">
+            <a id="about-cv" class="btn" target="_blank" rel="noopener" data-i18n="about.cv"></a>
+            <a id="about-pdf" class="btn" target="_blank" rel="noopener" data-i18n="about.pdf"></a>
+          </div>
+
+          <h2 class="section-title" data-i18n="about.awards"></h2>
+          <ul class="awards-list" id="about-awards"></ul>
+        </div>
+      </div>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <!-- JavaScript (el orden importa) -->
+    <script src="js/data/projects.js"></script>
+    <script src="js/data/products.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

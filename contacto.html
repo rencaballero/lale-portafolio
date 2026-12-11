@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto | Lale Hernández</title>
+    <meta name="description" content="Lale Hernández — dirección audiovisual, fotografía documental y edición." />
+
+    <!-- Tipografías
+         1) Adobe Fonts (las mismas de su portafolio: Acumin Pro + Plunct).
+            Quita el comentario y pon el ID de su kit (ver README).
+         2) Google Fonts: alternativas gratis mientras tanto. -->
+    <!-- <link rel="stylesheet" href="https://use.typekit.net/TU_KIT.css" /> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;700&family=Shadows+Into+Light+Two&display=swap" rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body data-page="contact">
+    <header id="site-header"></header>
+
+    <main>
+      <div class="container contact-grid" style="padding-top: var(--space-xl)">
+        <div class="contact-photo reveal">
+          <img id="contact-photo" alt="" />
+        </div>
+
+        <div>
+          <h1 class="page-title" data-i18n="contact.title"></h1>
+          <p class="page-subtitle" style="margin-left: 0; margin-bottom: var(--space-lg)" data-i18n="contact.subtitle"></p>
+
+          <!-- Formulario: para que llegue directo al correo, crear un formulario
+               gratis en formspree.io y cambiar TU_ID (ver README). Mientras tanto,
+               al enviar se abre el correo de la persona con el mensaje escrito. -->
+          <form id="contact-form" action="https://formspree.io/f/TU_ID" method="POST">
+            <div class="form-field">
+              <label for="name" data-i18n="contact.name"></label>
+              <input id="name" name="name" type="text" required />
+            </div>
+            <div class="form-field">
+              <label for="email" data-i18n="contact.email"></label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div class="form-field">
+              <label for="message" data-i18n="contact.message"></label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn" data-i18n="contact.send"></button>
+            <p class="contact-thanks" id="contact-thanks" data-i18n="contact.thanks" hidden></p>
+          </form>
+
+          <p class="contact-alt"><span data-i18n="contact.or"></span> <a data-email></a></p>
+        </div>
+      </div>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <!-- JavaScript (el orden importa) -->
+    <script src="js/data/projects.js"></script>
+    <script src="js/data/products.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

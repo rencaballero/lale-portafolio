@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda | Lale Hernández</title>
+    <meta name="description" content="Lale Hernández — dirección audiovisual, fotografía documental y edición." />
+
+    <!-- Tipografías
+         1) Adobe Fonts (las mismas de su portafolio: Acumin Pro + Plunct).
+            Quita el comentario y pon el ID de su kit (ver README).
+         2) Google Fonts: alternativas gratis mientras tanto. -->
+    <!-- <link rel="stylesheet" href="https://use.typekit.net/TU_KIT.css" /> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;700&family=Shadows+Into+Light+Two&display=swap" rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body data-page="shop">
+    <header id="site-header"></header>
+
+    <main>
+      <div class="container">
+        <header class="page-head">
+          <h1 class="page-title" data-i18n="shop.title"></h1>
+          <p class="page-subtitle" data-i18n="shop.subtitle"></p>
+        </header>
+
+        <div class="soon-banner reveal">
+          <h2 class="section-title" data-i18n="shop.soon"></h2>
+          <p data-i18n="shop.soonText"></p>
+          <a id="shop-notify" class="link-line" data-i18n="shop.notify"></a>
+        </div>
+
+        <div class="grid" id="shop-grid"></div>
+      </div>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <!-- JavaScript (el orden importa) -->
+    <script src="js/data/projects.js"></script>
+    <script src="js/data/products.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

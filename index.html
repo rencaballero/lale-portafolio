@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lale Hernández | Fotografía y cine documental</title>
+    <meta name="description" content="Lale Hernández — dirección audiovisual, fotografía documental y edición." />
+
+    <!-- Tipografías
+         1) Adobe Fonts (las mismas de su portafolio: Acumin Pro + Plunct).
+            Quita el comentario y pon el ID de su kit (ver README).
+         2) Google Fonts: alternativas gratis mientras tanto. -->
+    <!-- <link rel="stylesheet" href="https://use.typekit.net/TU_KIT.css" /> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;700&family=Shadows+Into+Light+Two&display=swap" rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body data-page="home">
+    <header id="site-header"></header>
+
+    <main>
+      <!-- ==========================
+           HERO
+      =========================== -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content fade-up">
+            <p class="eyebrow" data-i18n="home.eyebrow"></p>
+            <h1 class="hand-title" data-i18n="home.title"></h1>
+            <p class="hero-text" data-i18n="home.subtitle"></p>
+            <a href="portafolio.html" class="link-line" data-i18n="home.cta"></a>
+          </div>
+
+          <div class="hero-images fade-up delay">
+            <div class="hero-image image-top">
+              <img src="assets/images/hero/hero-1.jpg.jpeg" alt="Fotografía de Lale Hernández" />
+            </div>
+            <div class="hero-image image-bottom">
+              <img src="assets/images/hero/hero-2.jpg.jpeg" alt="Fotografía de Lale Hernández" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================
+           DEMO REEL
+      =========================== -->
+      <section class="reel">
+        <div class="container">
+          <p class="eyebrow center" data-i18n="home.reel"></p>
+          <div class="video-wrap reveal" id="home-reel"></div>
+        </div>
+      </section>
+
+      <!-- ==========================
+           TRABAJO SELECCIONADO
+      =========================== -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" data-i18n="home.selected"></h2>
+          </div>
+          <div class="grid" id="home-grid"></div>
+          <p class="center" style="margin-top: var(--space-xl)">
+            <a href="portafolio.html" class="link-line" data-i18n="home.all"></a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ==========================
+           SOBRE MÍ (resumen)
+      =========================== -->
+      <section class="section">
+        <div class="container split">
+          <div class="split-box reveal">
+            <p class="eyebrow" data-i18n="home.about.eyebrow"></p>
+            <h2 class="hand-title">Lale Hernández</h2>
+            <p data-i18n="home.about.text"></p>
+            <a href="sobre-mi.html" class="link-line" data-i18n="home.about.cta"></a>
+          </div>
+          <div class="arch reveal">
+            <img id="home-about-photo" alt="Lale Hernández" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================
+           TIENDA (próximamente)
+      =========================== -->
+      <section class="shop-teaser">
+        <img src="assets/images/hero/hero-2.jpg.jpeg" alt="" loading="lazy" />
+        <div class="content reveal">
+          <p class="eyebrow" data-i18n="home.shop.eyebrow"></p>
+          <h2 class="section-title" data-i18n="home.shop.title"></h2>
+          <p data-i18n="home.shop.text"></p>
+          <a href="tienda.html" class="link-line" data-i18n="shop.soon"></a>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <!-- JavaScript (el orden importa) -->
+    <script src="js/data/projects.js"></script>
+    <script src="js/data/products.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

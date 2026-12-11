@@ -1,0 +1,140 @@
+/* ===========================
+   RESET GENERAL
+=========================== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===========================
+   ESTILOS GENERALES
+=========================== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-text);
+  font-weight: 300;
+  font-size: 17px;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+img,
+iframe {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.container {
+  width: 90%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+.container-narrow {
+  width: 90%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.center {
+  text-align: center;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+main {
+  padding-top: var(--header-height);
+}
+
+/* ---------- Tipografía reutilizable ---------- */
+
+/* Texto pequeño en mayúsculas arriba de los títulos */
+.eyebrow {
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: var(--space-sm);
+}
+
+/* Título escrito a mano (como "Hola, soy Lale Hernández") */
+.hand-title {
+  font-family: var(--font-hand);
+  font-weight: 400;
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  line-height: 1.1;
+  color: var(--color-red);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Títulos de páginas y secciones: rojos */
+.page-title,
+.section-title {
+  font-weight: 700;
+  color: var(--color-red);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+}
+
+.page-title {
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+}
+
+.section-title {
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+}
+
+.page-subtitle {
+  color: var(--color-muted);
+  font-size: 1.1rem;
+  max-width: 620px;
+  margin: var(--space-sm) auto 0;
+}
