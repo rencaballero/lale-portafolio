@@ -5,8 +5,9 @@
   position: fixed;
   inset: 0 0 auto 0;
   z-index: 50;
-  background: rgba(250, 248, 245, 0.92);
-  backdrop-filter: blur(8px);
+  /* Fondo sólido: un backdrop-filter aquí haría que el menú de celular
+     (position: fixed) quedara atrapado dentro del header y se viera encimado */
+  background: var(--color-bg);
   transition: box-shadow var(--transition);
 }
 
@@ -153,9 +154,20 @@
 
 .mobile-menu {
   position: fixed;
-  inset: var(--header-height) 0 0 0;
-  background: var(--color-bg);
+  top: var(--header-height);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 49;
+  background: var(--color-bg); /* tapa por completo la página de atrás */
   padding: var(--space-lg) 8%;
+  overflow-y: auto;
+}
+
+/* Sin recuadro al tocar el botón (se mantiene para quien navega con teclado) */
+.menu-toggle:focus:not(:focus-visible),
+.icon-btn:focus:not(:focus-visible) {
+  outline: none;
 }
 
 .mobile-menu ul {
