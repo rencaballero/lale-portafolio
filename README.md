@@ -68,17 +68,12 @@ Su sitio de Adobe Portfolio usa dos fuentes de **Adobe Fonts**:
 - **Acumin Pro** → textos, menú y títulos de proyectos (en negritas y rojo).
 - **Plunct** → el título escrito a mano ("Hola, soy Lale Hernández").
 
-Mientras no se active Adobe Fonts, el sitio usa alternativas gratis de Google Fonts (**Archivo** y **Shadows Into Light Two**).
+**Plunct ya está activa**: viene del proyecto web `lale-portafolio` de Adobe Fonts (kit `won8exz`), enlazado en el `<head>` de cada página. Si Adobe no carga, se usa **Shadows Into Light Two** de respaldo.
 
-Para usar las fuentes reales (incluidas con la suscripción de Adobe Creative Cloud de Lale):
+**Acumin Pro** todavía no está en el kit, así que los textos usan **Archivo** (Google Fonts). Para activarla:
 
-1. Entrar a [fonts.adobe.com](https://fonts.adobe.com) con su cuenta.
-2. Buscar **Acumin Pro** y **Plunct** → "Agregar a proyecto web" → crear un proyecto llamado `lale-portafolio`.
-3. Adobe da una línea como `<link rel="stylesheet" href="https://use.typekit.net/abc1234.css">`.
-4. En cada `.html`, quitar el comentario de la línea `use.typekit.net/TU_KIT.css` y poner ese ID.
-5. En el proyecto web de Adobe, agregar el dominio donde se publique la página.
-
-No hay que cambiar el CSS: `variables.css` ya pide `acumin-pro` y `plunct` primero.
+1. En [fonts.adobe.com](https://fonts.adobe.com), busca **Acumin Pro** → "Añadir a proyecto web" → elige el proyecto `lale-portafolio` que ya existe.
+2. Listo: el link del kit no cambia, y `variables.css` ya pide `acumin-pro` primero.
 
 ## Formulario de contacto
 
@@ -116,6 +111,7 @@ Opciones gratis para un sitio estático como este: **GitHub Pages**, **Netlify**
 - [ ] Fotos originales en alta resolución (para no depender de Adobe Portfolio y para la tienda).
 - [ ] Revisar las traducciones al inglés y francés.
 - [ ] Descripción de "La vida de una DJ" (en su sitio actual no tiene texto).
-- [ ] Activar las fuentes de Adobe (ver arriba).
+- [x] Plunct desde Adobe Fonts.
+- [ ] Agregar Acumin Pro al kit de Adobe (ver arriba).
 - [ ] Configurar Formspree.
 - [ ] Revisar si el reproductor de video de Adobe funciona fuera de su portafolio; si no, usar los videos de Vimeo.

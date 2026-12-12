@@ -17,9 +17,9 @@
      Su portafolio de Adobe usa:
        · Acumin Pro  → textos y títulos de proyectos
        · Plunct      → el título grande escrito a mano
-     Son fuentes de Adobe Fonts. Si se activa el kit de
-     Adobe (ver README) se usan las reales; mientras
-     tanto, se usan alternativas gratis de Google Fonts. */
+     Plunct ya viene del kit de Adobe Fonts (won8exz).
+     Acumin Pro todavía no está en el kit, así que los
+     textos usan Archivo (Google Fonts) mientras tanto. */
   --font-text: "acumin-pro", "Archivo", "Helvetica Neue", Arial, sans-serif;
   --font-hand: "plunct", "Shadows Into Light Two", cursive;
 
