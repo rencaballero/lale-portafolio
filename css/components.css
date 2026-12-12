@@ -258,7 +258,7 @@
 
 .card-media {
   overflow: hidden;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 4 / 5; /* todas las fotos del mismo tamaño para que los títulos queden alineados */
   background: var(--color-bg-alt);
 }
 
@@ -271,12 +271,6 @@
 
 .card:hover .card-media img {
   transform: scale(1.04);
-}
-
-/* En la cuadrícula alternamos formatos para que respire (como Esther) */
-.grid .card:nth-child(6n + 2) .card-media,
-.grid .card:nth-child(6n + 4) .card-media {
-  aspect-ratio: 3 / 4;
 }
 
 .card-title {
