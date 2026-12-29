@@ -138,7 +138,6 @@ const PROJECTS = [
       "892567a7-f932-4dfd-bb0c-191eb7b58c41_rw_1920.jpg?h=3d76a712d34b8bc701bc0cc3c09823f8",
       "1ecc4fdc-a144-4cc9-866c-76a0410b78d5_rw_1920.jpg?h=6061c8e348fbe444fec3ac63a95d09ac",
       "c917702f-b128-4c5f-b23d-9d37f0af4fe5_rw_3840.jpg?h=9c6dd47cc7c611cafac745e3c10a81fd",
-      "00b77617-e959-4c64-a541-106794cb2a23_rw_3840.jpg?h=27d9a7784c96232b6d2f8fc291f43266",
       "12879e16-339c-430d-8141-c0e7921a19e4_rw_3840.jpg?h=4afb093fc675bdd527eb22c0c9d283d0",
     ],
   },
