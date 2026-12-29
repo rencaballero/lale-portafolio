@@ -29,8 +29,10 @@ const SITE = {
     instagram: "https://www.instagram.com/lalehdez4",
     vimeo: "https://vimeo.com/user187248027",
     linkedin: "http://www.linkedin.com/in/alejandra-hernandez-928143447",
-    cv: "https://drive.google.com/file/d/160thCo3wNYzCrLzCrpKZEaCERzr31l1A/view?usp=sharing",
-    portfolioPdf: "https://drive.google.com/file/d/126CReYJ_AqHFvfyWNx_DvSUfeRduXUu_/view?usp=sharing",
+    // CV y portafolio: PDFs en Google Drive. Se abren en el visor de "Sobre mí" (sólo ver).
+    // La descarga se bloquea en Drive, en cada archivo: ver "CV y portafolio" en el README.
+    cv: "https://drive.google.com/file/d/160thCo3wNYzCrLzCrpKZEaCERzr31l1A/preview",
+    portfolioPdf: "https://drive.google.com/file/d/126CReYJ_AqHFvfyWNx_DvSUfeRduXUu_/preview",
   },
 };
 

@@ -75,6 +75,18 @@ Su sitio de Adobe Portfolio usa dos fuentes de **Adobe Fonts**:
 1. En [fonts.adobe.com](https://fonts.adobe.com), busca **Acumin Pro** → "Añadir a proyecto web" → elige el proyecto `lale-portafolio` que ya existe.
 2. Listo: el link del kit no cambia, y `variables.css` ya pide `acumin-pro` primero.
 
+## CV y portafolio (sólo ver)
+
+Los botones **Ver CV** y **Ver portafolio** de `sobre-mi.html` abren los PDF de Google Drive en un visor dentro de la página. Los links están en `js/data/projects.js` → `SITE.links` y deben terminar en `/preview`.
+
+El visor no bloquea la descarga por sí solo: **eso se apaga en Google Drive**, en cada archivo, con la cuenta dueña:
+
+1. Clic derecho en el archivo → **Compartir** → engrane de configuración.
+2. Desmarcar la opción que deja a lectores **descargar, imprimir y copiar**.
+3. Dejar el acceso en "Cualquier persona con el enlace" → **Lector**.
+
+No subas los PDF a este repositorio: cualquiera podría descargarlos. Nada impide una captura de pantalla.
+
 ## Formulario de contacto
 
 Ahora mismo, al enviar el formulario se abre el correo de la persona con el mensaje ya escrito para `alehernare@gmail.com`.

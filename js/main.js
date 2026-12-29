@@ -176,14 +176,40 @@ function renderShop() {
   if (notify) notify.href = `mailto:${SITE.email}?subject=Tienda%20-%20Avísame`;
 }
 
+/* ---------- Visor de documentos (CV y portafolio, sólo ver) ---------- */
+function openDocViewer(url, titleKey) {
+  let box = document.querySelector(".doc-viewer");
+  if (!box) {
+    box = document.createElement("dialog"); // <dialog> cierra con Escape y devuelve el foco al botón
+    box.className = "doc-viewer";
+    box.innerHTML = `
+      <button type="button" class="lb-btn lb-close" data-i18n-aria="viewer.close">✕</button>
+      <iframe allow="fullscreen"></iframe>`;
+    box.querySelector(".lb-close").onclick = () => box.close();
+    box.onclick = (e) => e.target === box && box.close();
+    box.onclose = () => {
+      box.querySelector("iframe").remove(); // deja de cargar el documento
+      box.remove();
+      document.body.classList.remove("no-scroll");
+    };
+    document.body.appendChild(box);
+  }
+  const frame = box.querySelector("iframe");
+  frame.title = `${t(titleKey)} — Lale Hernández`;
+  frame.src = url;
+  applyTranslations(box);
+  document.body.classList.add("no-scroll");
+  box.showModal();
+}
+
 /* ---------- SOBRE MÍ ---------- */
 function renderAbout() {
   const photo = document.getElementById("about-photo");
   if (photo) photo.src = SITE.aboutPhoto;
   const cv = document.getElementById("about-cv");
-  if (cv) cv.href = SITE.links.cv;
+  if (cv) cv.onclick = () => openDocViewer(SITE.links.cv, "about.cv");
   const pdf = document.getElementById("about-pdf");
-  if (pdf) pdf.href = SITE.links.portfolioPdf;
+  if (pdf) pdf.onclick = () => openDocViewer(SITE.links.portfolioPdf, "about.pdf");
 
   const awards = document.getElementById("about-awards");
   if (awards) {
